@@ -2,13 +2,13 @@ annotations:
   category: DeveloperTools
   artifacthub.io/images: |
     - name: documenso
-      image: docker.io/documenso/documenso:v2.21.0
+      image: docker.io/documenso/documenso:v2.21.1
     - name: postgresql
       image: ghcr.io/cloudnative-pg/postgresql:18.4-system-trixie
   artifacthub.io/license: MIT
 name: documenso
 apiVersion: v2
-appVersion: 2.21.0
+appVersion: 2.21.1
 dependencies:
   - name: common
     repository: https://charts.bitnami.com/bitnami
