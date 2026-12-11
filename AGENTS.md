@@ -4,9 +4,9 @@
 
 Chart Helm pour [Documenso](https://github.com/documenso/documenso), une plateforme open-source de signature électronique de documents. Le chart est basé sur les conventions Bitnami (dépendance `common` chart) et cible un déploiement Kubernetes avec PostgreSQL (CloudNativePG), cert-manager pour les certificats TLS et de signature.
 
-- **Image** : `docker.io/documenso/documenso` (tag actuel : `v2.21.1`)
+- **Image** : `docker.io/documenso/documenso` (tag actuel : `v2.23.0`)
 - **Port applicatif** : `3000` (Next.js)
-- **Version du chart** : `0.4.8` (voir `Chart.yaml`)
+- **Version du chart** : `0.5.0` (voir `Chart.yaml`)
 - **Mainteneur** : Benoît Pourre (@captnbp)
 
 ## Structure du dépôt

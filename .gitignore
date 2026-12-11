@@ -5,3 +5,5 @@
 values-*.yaml
 charts
 artifacthub-repo.yml
+IMPLEMENTATION_PLAN.md
+IMPLEMENTATION_SUMMARY.md
